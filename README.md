@@ -43,12 +43,19 @@ Career and mentorship platform.
 - Event-driven service communication using Kafka.
 - Built with Spring technologies and Kafka.
 
-### [Mini Jenkins Clone](https://github.com/ankitchauhan09/mini_jenkins_clone)
+### [Mini Jenkins](https://github.com/ankitchauhan09/mini_jenkin)
 Jenkins-inspired CI/CD application.
 - GitHub integration for build workflows.
 - Live build-log streaming using Server-Sent Events (SSE).
 - JWT-based authentication and PostgreSQL persistence.
 - Built with Spring Boot, Next.js and PostgreSQL.
+
+
+
+### [File Storage Backend](https://github.com/ankitchauhan09/filestorage_backend)
+Java/Spring-based multi-service file storage backend.
+- Separate modules for API gateway, authentication, user, storage management, and MinIO integration.
+- Maven dependencies include Spring Boot, Spring Cloud Gateway, PostgreSQL, Redis, Keycloak Admin Client, and MinIO.
 
 ## Professional Experience
 
