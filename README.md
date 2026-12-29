@@ -39,23 +39,21 @@ Collaborative browser-based code editor.
 ### [Jobly](https://github.com/ankitchauhan09/Jobly)
 Career and mentorship platform.
 - Job and internship platform with mentorship features.
-- Real-time communication features using WebRTC and WebSockets.
-- Event-driven service communication using Kafka.
-- Built with Spring technologies and Kafka.
+- Backend services for jobs, applications, mentorship, chat, payments and notifications.
+- STOMP/WebSocket chat, Kafka publishing, and SSE notification endpoints.
+- React/Vite frontend with Spring services.
 
 ### [Mini Jenkins](https://github.com/ankitchauhan09/mini_jenkin)
 Jenkins-inspired CI/CD application.
-- GitHub integration for build workflows.
-- Live build-log streaming using Server-Sent Events (SSE).
-- JWT-based authentication and PostgreSQL persistence.
-- Built with Spring Boot, Next.js and PostgreSQL.
-
-
+- Multi-stage shell builds, JGit repository cloning/pulling, Quartz scheduling, and GitHub push-event webhooks.
+- Stored build logs and SSE project-status updates.
+- Spring Boot, JWT, PostgreSQL, Next.js and TypeScript.
 
 ### [File Storage Backend](https://github.com/ankitchauhan09/filestorage_backend)
 Java/Spring-based multi-service file storage backend.
 - Separate modules for API gateway, authentication, user, storage management, and MinIO integration.
-- Maven dependencies include Spring Boot, Spring Cloud Gateway, PostgreSQL, Redis, Keycloak Admin Client, and MinIO.
+- MinIO object upload/download and batch operations, Redis-cached file lists, and PostgreSQL-backed metadata.
+- Spring Boot, WebClient, Keycloak and MinIO SDK.
 
 ## Professional Experience
 
